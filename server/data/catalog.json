@@ -1,0 +1,206 @@
+[
+  {
+    "name": "LS2 FF353 Rapid II Full Face Helmet",
+    "category": "Helmets",
+    "price": 3500,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCCbhQ_VeysQ5Z2D2gifrO-37xO6PmQM6_58DvwakpkQ&s=10",
+    "description": "LS2 full-face urban-touring helmet with HPTT shell and ECE 22.06 homologation. Demo store price; not a live retailer quote.",
+    "legacyName": "Full Face Motorcycle Helmet",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 15
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "source": "https://ls2helmets.com/helmets/full-face/rapid-ii",
+    "filename": "ls2-rapid-ii.jpg"
+  },
+  {
+    "name": "Alpinestars T-GP Plus R V4 Jacket",
+    "category": "Jackets",
+    "price": 2800,
+    "image": "https://eu.alpinestars.com/cdn/shop/files/3300524-1100-fr_t-gp-plus-r-v4-jacket.png?v=1721824857",
+    "description": "Alpinestars textile motorcycle jacket with sport fit and protective shoulder/elbow armor. Demo store price; not a live retailer quote.",
+    "legacyName": "Riding Jacket",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "source": "https://www.alpinestars.com/products/t-gp-plus-r-v4-jacket-black-black",
+    "filename": "alpinestars-jacket.jpg"
+  },
+  {
+    "name": "Alpinestars SMX-1 Air V2 Gloves",
+    "category": "Gloves",
+    "price": 850,
+    "image": "https://www.americanmotos.com/cdn/shop/files/TEMPORALMENTESINIMAGEN-GUANTESALPINESTARSSMX-1AIRV2NEGRO_3.png?v=1749680343&width=1445",
+    "description": "Alpinestars ventilated motorcycle gloves with protective knuckle construction. Demo store price; not a live retailer quote.",
+    "legacyName": "Riding Gloves",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 24
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 15
+      }
+    ],
+    "source": "https://www.americanmotos.com/products/guantes-alpinestars-smx-1-air-v2-negro",
+    "filename": "alpinestars-gloves.png"
+  },
+  {
+    "name": "Alpinestars Faster-3 Riding Shoes",
+    "category": "Accessories",
+    "price": 2200,
+    "image": "https://d2akct5dekqm4p.cloudfront.net/33/media/1600x1600/2510219-131-fr-faster-3-shoe-1011954.jpg",
+    "description": "Alpinestars motorcycle riding shoes with reinforced ankle construction. Demo store price; not a live retailer quote.",
+    "legacyName": "Riding Shoes",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 12
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 9
+      }
+    ],
+    "source": "https://www.alpinestarsphilippines.com/shop/racing-sport/",
+    "filename": "alpinestars-shoes.jpg"
+  },
+  {
+    "name": "HJC C10 Full Face Helmet",
+    "category": "Helmets",
+    "price": 4990,
+    "image": "https://maximomoto.co.uk/cdn/shop/files/1671215-zz_tm184101s_1-2---Copy-Copy-Copy-Copy-Copy-Copy_61b8820c-0940-4f6a-b5c8-939468bc2a1f.jpg?v=1741115634",
+    "description": "Motorcycle riding gear. Classroom demonstration listing and price.",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "name": "Alpinestars T-SPS Air Jacket",
+    "category": "Jackets",
+    "price": 7490,
+    "image": "https://edimotocenter.com/i/341/341873/t-sps-air-jacket.webp",
+    "description": "Motorcycle riding gear. Classroom demonstration listing and price.",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "name": "LS2 Dart II Gloves",
+    "category": "Gloves",
+    "price": 1890,
+    "image": "https://cdn-iutgbvdd.sportsbikeshop.co.uk/image/upload/product-legacy/ls2_gloves_dart-ii_black.jpg",
+    "description": "Motorcycle riding gear. Classroom demonstration listing and price.",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "name": "Alpinestars Nucleon KR-2i Back Protector",
+    "category": "Accessories",
+    "price": 2990,
+    "image": "https://www.twowheel.co.uk/images/thumbnails/2000/2000/detailed/62/Alpinestars-nucleon_KR-2i-back-armour.jpg",
+    "description": "Motorcycle riding gear. Classroom demonstration listing and price.",
+    "variants": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 10
+      }
+    ]
+  }
+]
