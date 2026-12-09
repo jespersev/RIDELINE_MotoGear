@@ -30,14 +30,7 @@ export async function initialize(){
  }
  await marker.updateOne({_id:'catalog-images-v5'},{$setOnInsert:{initializedAt:new Date()}},{upsert:true});
  }
- if(!await marker.findOne({_id:'catalog-images-v7'})){
- const catalog=JSON.parse(readFileSync(new URL('../data/catalog.json',import.meta.url),'utf8'));
- const previous={"LS2 Dart II Gloves": "https://www.ls2helmets.com.au/cdn/shop/files/LS2A70011F0112SM.jpg?v=1764207406&width=1080", "Alpinestars Nucleon KR-2i Back Protector": "https://static.ticimax.cloud/56909/Uploads/UrunResimleri/buyuk/alpinestars-nucleon-kr-2i-back-protect-ea33a4.png"};
- for(const [name,oldImage] of Object.entries(previous)){
- const item=catalog.find(p=>p.name===name);
- await Product.updateOne({name,$or:[{image:oldImage},{image:''},{image:{$exists:false}}]},{$set:{image:item.image}});
- }
- await marker.updateOne({_id:'catalog-images-v7'},{$setOnInsert:{initializedAt:new Date()}},{upsert:true});
- }
+ const imageFixes = [{"name": "LS2 Dart II Gloves", "old": "https://www.ls2helmets.com.au/cdn/shop/files/LS2A70011F0112SM.jpg?v=1764207406&width=1080", "image": "https://cdn-iutgbvdd.sportsbikeshop.co.uk/image/upload/product-legacy/ls2_gloves_dart-ii_black.jpg"}, {"name": "Alpinestars Nucleon KR-2i Back Protector", "old": "https://static.ticimax.cloud/56909/Uploads/UrunResimleri/buyuk/alpinestars-nucleon-kr-2i-back-protect-ea33a4.png", "image": "https://www.ingearmoto.com/cdn/shop/files/alpinestars-nucleon-kr-2i-back-protector-insertalpinestars-4091561.jpg?v=1764887109&width=1445"}];
+ for(const item of imageFixes) await Product.updateOne({name:item.name,$or:[{image:item.old},{image:''},{image:{$exists:false}}]},{$set:{image:item.image}});
  console.log('MongoDB connected: '+mongoose.connection.name);
 }

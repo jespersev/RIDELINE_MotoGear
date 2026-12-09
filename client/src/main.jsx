@@ -154,15 +154,12 @@ function Provider({ children }) {
     </Auth.Provider>
   );
 }
+const imageAlternatives = {"https://cdn-iutgbvdd.sportsbikeshop.co.uk/image/upload/product-legacy/ls2_gloves_dart-ii_black.jpg": ["https://static.wixstatic.com/media/e6fdda_8ca9c942a5954ca69af48d294d6565cd~mv2.png", "https://sklep627853.shoparena.pl/userdata/public/gfx/32941.jpg"], "https://www.ls2helmets.com.au/cdn/shop/files/LS2A70011F0112SM.jpg?v=1764207406&width=1080": ["https://cdn-iutgbvdd.sportsbikeshop.co.uk/image/upload/product-legacy/ls2_gloves_dart-ii_black.jpg", "https://static.wixstatic.com/media/e6fdda_8ca9c942a5954ca69af48d294d6565cd~mv2.png", "https://sklep627853.shoparena.pl/userdata/public/gfx/32941.jpg"], "https://www.ingearmoto.com/cdn/shop/files/alpinestars-nucleon-kr-2i-back-protector-insertalpinestars-4091561.jpg?v=1764887109&width=1445": ["https://www.alpinestars.com/cdn/shop/files/F09C3412-D4EA-4C50-99E9-78E6CD42E271_56dd4dd3-8ff2-4867-aaa4-571273d030b8.png?v=1783755739&width=1600"], "https://static.ticimax.cloud/56909/Uploads/UrunResimleri/buyuk/alpinestars-nucleon-kr-2i-back-protect-ea33a4.png": ["https://www.ingearmoto.com/cdn/shop/files/alpinestars-nucleon-kr-2i-back-protector-insertalpinestars-4091561.jpg?v=1764887109&width=1445", "https://www.alpinestars.com/cdn/shop/files/F09C3412-D4EA-4C50-99E9-78E6CD42E271_56dd4dd3-8ff2-4867-aaa4-571273d030b8.png?v=1783755739&width=1600"]};
 function ProductImage({src, alt, loading}) {
-  const alternatives = {
-    "https://cdn-iutgbvdd.sportsbikeshop.co.uk/image/upload/product-legacy/ls2_gloves_dart-ii_black.jpg": "https://static.wixstatic.com/media/e6fdda_8ca9c942a5954ca69af48d294d6565cd~mv2.png",
-    "https://www.twowheel.co.uk/images/thumbnails/2000/2000/detailed/62/Alpinestars-nucleon_KR-2i-back-armour.jpg": "https://www.alpinestars.com/cdn/shop/files/F09C3412-D4EA-4C50-99E9-78E6CD42E271_56dd4dd3-8ff2-4867-aaa4-571273d030b8.png?v=1783755739&width=832"
-  };
   const [attempt, setAttempt] = useState(0);
   useEffect(() => setAttempt(0), [src]);
-  const current = attempt === 0 ? src : attempt === 1 ? alternatives[src] : null;
-  return <div className="imageframe">{current && <img key={current} src={current} alt={alt} loading={loading} onError={() => setAttempt(n => n + 1)} />}</div>;
+  const sources = [src, ...(imageAlternatives[src] || [])].filter(Boolean);
+  return <div className="imageframe">{sources[attempt] && <img src={sources[attempt]} alt={alt} loading={loading} onError={() => setAttempt(n => n + 1)} />}</div>;
 }
 function Header() {
   const { user, cart, logout } = useAuth();

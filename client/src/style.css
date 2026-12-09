@@ -630,9 +630,9 @@
 main.inner-content{padding-top:220px;min-height:70vh}
 @media(max-width:600px){.siteheader .brandbar{top:6px;left:6%;height:44px}.siteheader .wordbrand{width:110px;gap:1px}.siteheader .wordbrand img{width:110px;height:25px}.siteheader .wordbrand span{font-size:8px;line-height:10px}main.inner-content{padding-top:150px}}
 
-/* V7: restore original showroom wordmark width; subtitle stays secondary. */
-.siteheader .brandbar{top:12px;height:56px}
-.siteheader .wordbrand{width:155px;max-height:none;gap:0}
-.siteheader .wordbrand img{width:155px;height:auto;object-fit:contain;max-width:none}
-.siteheader .wordbrand span{font-size:9px;line-height:11px;letter-spacing:.24em;margin-top:-10px}
-@media(max-width:600px){.siteheader .brandbar{top:5px;height:48px}.siteheader .wordbrand{width:128px}.siteheader .wordbrand img{width:128px}.siteheader .wordbrand span{font-size:8px;line-height:10px;margin-top:-8px}}
+/* V7: full-size transparent brand, compact descriptor. */
+.siteheader .brandbar{top:14px;height:48px}
+.siteheader .wordbrand{width:155px;max-height:none;gap:3px}
+.siteheader .wordbrand img{width:155px;height:auto;max-width:none}
+.siteheader .wordbrand span{font-size:9px;line-height:11px;letter-spacing:.20em}
+@media(max-width:600px){.siteheader .brandbar{top:7px;height:44px}.siteheader .wordbrand{width:120px}.siteheader .wordbrand img{width:120px;height:auto}.siteheader .wordbrand span{font-size:8px;line-height:10px}}

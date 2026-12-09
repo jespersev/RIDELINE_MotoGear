@@ -1,4 +1,4 @@
-# RIDELINE MotoGear — Local MongoDB
+# RIDELINE MotoGear
 Install MongoDB Community Server as a Windows service and MongoDB Compass. Connect Compass to mongodb://127.0.0.1:27017. Run RUN_PROJECT.bat (installs dependencies on first run) or install dependencies with npm install, npm install --prefix server, npm install --prefix client and run npm run dev. Open http://localhost:5173. Database rideline_motogear is initialized automatically. Demo admin: admin@rideline.local / Admin12345. Demo customer: customer@example.com / Customer123. Local classroom use only; change demo passwords and JWT secret before any deployment. Existing in-memory accounts cannot be recovered after restart. Local standalone MongoDB does not support multi-document transactions; checkout uses conditional stock updates and best-effort rollback, not crash-safe transactions. Do not expose the local database to the internet.
 
 ## Showroom-inspired UI update
