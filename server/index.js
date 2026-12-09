@@ -24,12 +24,18 @@ app.use(
 app.get("/api/health", (req, res) =>
   res.json({
     ok: true,
-    database:
-      "MongoDB",
+    database: "MongoDB",
   }),
 );
 app.use("/api", routes);
 app.use((req, res) => res.status(404).json({ message: "Endpoint not found" }));
 app.use(errorHandler);
-try { await initialize(); } catch (error) { console.error("MongoDB startup failed:", error.message); process.exit(1); }
-app.listen(Number(process.env.PORT) || 5000, "127.0.0.1", () => console.log("RIDELINE API http://localhost:5000"));
+try {
+  await initialize();
+} catch (error) {
+  console.error("MongoDB startup failed:", error.message);
+  process.exit(1);
+}
+app.listen(Number(process.env.PORT) || 5000, "127.0.0.1", () =>
+  console.log("RIDELINE API http://localhost:5000"),
+);
